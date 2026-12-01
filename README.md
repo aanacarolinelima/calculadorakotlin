@@ -7,9 +7,9 @@ Sem uso do Eval
 Cada número aceita uma só vírgula, e um operador repetido substitui o anterior (o "-" após ×, ÷ ou ^ indica número negativo).
 
 # estrutura
-Calculadora.kt
-MainActivity.kt	
-activity_main.xml	
+Calculadora.kt - 
+MainActivity.kt	- 
+activity_main.xml	- 
 CalculadoraTest.kt
 
 # como executar
